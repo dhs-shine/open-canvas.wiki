@@ -1,1 +1,1 @@
-https://langchain-ai.github.io/langgraph/cloud/reference/api/api_ref.html#tag/assistants
+https://langchain-ai.github.io/langgraph/cloud/reference/api/api_ref.html
