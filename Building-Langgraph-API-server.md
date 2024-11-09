@@ -179,5 +179,55 @@ root@c3da4fb5e330:~# cd /api/
 root@c3da4fb5e330:/api# ls
 Dockerfile       Makefile   benchmark    constraints-license.txt  constraints.txt  healthcheck.pyc  logging.json  poetry.lock     scripts
 Dockerfile.node  README.md  compose.yml  constraints-storage.txt  healthcheck.py   langgraph_api    openapi.json  pyproject.toml  tests
+root@c3da4fb5e330:/api# cd /api/
+root@c3da4fb5e330:/api# ls
+Dockerfile       Makefile   benchmark    constraints-license.txt  constraints.txt  healthcheck.pyc  logging.json  poetry.lock     scripts
+Dockerfile.node  README.md  compose.yml  constraints-storage.txt  healthcheck.py   langgraph_api    openapi.json  pyproject.toml  tests
+root@c3da4fb5e330:/api# cd langgraph_api/
+root@c3da4fb5e330:/api/langgraph_api# ls
+__init__.pyc  api  auth  config.pyc  cron_scheduler.pyc  http.pyc  js  lifespan.pyc  metadata.pyc  models  patch.pyc  queue.pyc  server.pyc  shared
+root@c3da4fb5e330:/api/langgraph_api# cd api/
+root@c3da4fb5e330:/api/langgraph_api/api# ls
+__init__.pyc  assistants.pyc  meta.pyc  openapi.pyc  runs.pyc  store.pyc  threads.pyc
+root@c3da4fb5e330:/api/langgraph_api/api# tree
+.
+├── __init__.pyc
+├── assistants.pyc
+├── meta.pyc
+├── openapi.pyc
+├── runs.pyc
+├── store.pyc
+└── threads.pyc
 
+1 directory, 7 files
+root@c3da4fb5e330:/api/langgraph_api/api# cd ..
+root@c3da4fb5e330:/api/langgraph_api# ls
+__init__.pyc  api  auth  config.pyc  cron_scheduler.pyc  http.pyc  js  lifespan.pyc  metadata.pyc  models  patch.pyc  queue.pyc  server.pyc  shared
+root@c3da4fb5e330:/api/langgraph_api# cd models/
+root@c3da4fb5e330:/api/langgraph_api/models# ls
+__init__.pyc  run.pyc
+root@c3da4fb5e330:/api/langgraph_api/models# tree
+.
+├── __init__.pyc
+└── run.pyc
+
+1 directory, 2 files
+root@c3da4fb5e330:/api/langgraph_api/models# cd ..
+root@c3da4fb5e330:/api/langgraph_api# ls
+__init__.pyc  api  auth  config.pyc  cron_scheduler.pyc  http.pyc  js  lifespan.pyc  metadata.pyc  models  patch.pyc  queue.pyc  server.pyc  shared
+root@c3da4fb5e330:/api/langgraph_api# cd auth/
+root@c3da4fb5e330:/api/langgraph_api/auth# ls
+__init__.pyc  langsmith  middleware.pyc  noop.pyc
+root@c3da4fb5e330:/api/langgraph_api/auth# tree
+.
+├── __init__.pyc
+├── langsmith
+│   ├── __init__.pyc
+│   ├── backend.pyc
+│   └── client.pyc
+├── middleware.pyc
+└── noop.pyc
+
+2 directories, 6 files
+root@c3da4fb5e330:/api/langgraph_api/auth# 
 ```
