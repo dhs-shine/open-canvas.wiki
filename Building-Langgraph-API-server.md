@@ -163,3 +163,21 @@ RUN (test ! -f /api/langgraph_api/js/build.mts && echo "Prebuild script not foun
 \ Building...#10 unpacking to docker.io/library/my-first-langgraph-api-server:latest 16.0s done
 | Building...#10 DONE 36.2s
 ```
+
+# Langgraph cloud api source?
+
+```
+(langgraph) dhsshin@DESKTOP-603R0O2:~/Workspace/open-canvas$ docker run -tdi my-first-langgraph-api-server:latest bash
+c3da4fb5e33086016263e01cc064a080da5699c3e053f1819297aceecea632f0
+(langgraph) dhsshin@DESKTOP-603R0O2:~/Workspace/open-canvas$ docker ps -a
+CONTAINER ID   IMAGE                                  COMMAND   CREATED          STATUS                      PORTS     NAMES
+c3da4fb5e330   my-first-langgraph-api-server:latest   "bash"    48 seconds ago   Up 47 seconds (unhealthy)             inspiring_euler
+(langgraph) dhsshin@DESKTOP-603R0O2:~/Workspace/open-canvas$ docker exec -it inspiring_euler bash
+root@c3da4fb5e330:/deps/open-canvas# ls
+LICENSE  README.md  components.json  evals  langgraph.json  next-env.d.ts  next.config.mjs  node_modules  package.json  postcss.config.mjs  public  src  tailwind.config.ts  tsconfig.json  yarn.lock
+root@c3da4fb5e330:~# cd /api/
+root@c3da4fb5e330:/api# ls
+Dockerfile       Makefile   benchmark    constraints-license.txt  constraints.txt  healthcheck.pyc  logging.json  poetry.lock     scripts
+Dockerfile.node  README.md  compose.yml  constraints-storage.txt  healthcheck.py   langgraph_api    openapi.json  pyproject.toml  tests
+
+```
